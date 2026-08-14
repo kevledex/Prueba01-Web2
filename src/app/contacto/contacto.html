@@ -1,0 +1,13 @@
+<div>
+    <h2>CONTACTO</h2>
+    <form [formGroup]="formularioContactoBuilder">
+        <label>Nombre</label>
+        <input formControlName="name" type="text" minlength="3" maxlength="20">
+
+        <label>Correo</label>
+        <input formControlName="correo" type="email">
+
+        <label>Telefono</label>
+        <input formControlName="telefono" type="number" minlength="10" maxlength="10">
+    </form>
+</div>
